@@ -1,0 +1,24 @@
+<body>
+    <div class="cardCover">
+    <br>
+    <div class="cardHeader">
+        <h1>Order Card</h1>
+        <h2>Recipe Name: <span class="headerValue">{{orderName}}</span></h2>
+        <h2>Orders: <span class="headerValue">{{orderNum}}</span></h2>
+        <h2>Ingredients: <span class="headerValue">{{orderIngredients}}</span></h2>
+    </div>
+    <hr>
+    <div class="readOnly">
+        <input type="text" [value]="orderName" readonly class="value"><br>
+        <input type="number" [value]="orderNum" readonly class="value"><br>
+        <input type="text" [value]="orderIngredients" readonly class="value"><br>
+    </div>
+    <hr>
+    <div class="editOnly">
+        <input #newOrderName type="text" placeholder="New Order Name"><br>
+        <input #newOrderNum type="number" placeholder="Number of Orders"><br>
+        <input #newOrderIngredients type="text" placeholder="Order Ingredients"><br>
+        <button (click)="updateOrderDetails(newOrderName.value, newOrderNum.value, newOrderIngredients.value)">Update Order</button>
+    </div>
+    </div>
+</body>

@@ -1,0 +1,67 @@
+* {
+    font-family: Arial, sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.cardCover {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    outline: 1px solid rgb(255, 78, 18);
+    background-color: rgb(255, 236, 230);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+h1 {
+        color: rgb(255, 78, 18);
+        text-align: center;
+        font-weight: bold;
+    }
+h2 {
+    text-align: left;
+    margin: 5px 40px 5px;
+}
+.headerValue {
+    font-weight: normal;
+}
+hr {
+    margin: 10px 40px 10px;
+}
+.readOnly input, .editOnly input {
+    width: 81%;
+    margin: 5px 40px 5px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+.value {
+    font-size: 15px;
+}
+::placeholder {
+    color: #aaa;
+    opacity: 1;
+    font-size: 15px;
+}
+.editOnly button {
+    display: block;
+    margin: 15px 40px 25px 40px;
+    background-color: rgb(255, 78, 18);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+}
+.editOnly button:hover {
+    background-color: rgb(250, 179, 48);
+}
